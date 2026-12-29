@@ -1,0 +1,45 @@
+{
+  "benchmark": {
+    "cards": 18,
+    "cases": 126,
+    "baseline": {
+      "tp": 18,
+      "fp": 108,
+      "tn": 0,
+      "fn": 0,
+      "acceptance_precision": 0.14285714285714285,
+      "valid_retention": 1.0,
+      "invalid_rejection_rate": 0.0,
+      "false_accepts_by_type": {
+        "wrong_answer": 18,
+        "duplicate_choice": 18,
+        "unknown_source": 18,
+        "topic_swap": 18,
+        "modified_prompt": 18,
+        "modified_explanation": 18
+      }
+    },
+    "grounded": {
+      "tp": 18,
+      "fp": 0,
+      "tn": 108,
+      "fn": 0,
+      "acceptance_precision": 1.0,
+      "valid_retention": 1.0,
+      "invalid_rejection_rate": 1.0,
+      "false_accepts_by_type": {}
+    }
+  },
+  "simulation": {
+    "runs": 100,
+    "rounds_per_run": 250,
+    "random_engagement": 0.4648,
+    "adaptive_engagement": 0.64016,
+    "difference": 0.17536,
+    "approx_95_ci": [
+      0.16353145064324232,
+      0.18718854935675766
+    ],
+    "note": "Synthetic stationary Bernoulli rewards; no real player experiment."
+  }
+}
